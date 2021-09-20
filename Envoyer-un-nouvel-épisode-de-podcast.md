@@ -17,7 +17,9 @@ Note à propos de l'image : vous pouvez uploader votre image en JPG, PNG, BMP, c
 <details>
   <summary>Fichier texte pour créer l'épisode</summary>
 
-Copiez-collez ce texte dans un éditeur de texte ou dans un logiciel adapté au Markdown. 
+Copiez-collez ce texte dans un éditeur de texte.
+- Si vous ne voulez vraiment rien télécharger, vous pouvez utiliser le Bloc-Notes (Notepad) de Windows.
+- Je vous conseille cependant d'essayer l'éditeur de texte **Mark Text**, il est fait pour ça et il est assez sympa. [Vous pouvez le télécharger en cliquant ici et en choisissant la version qui vous convient (Windows, macOS, Linux).](https://github.com/marktext/marktext/releases)
 
 
 J'attire votre attention sur plusieurs points importants :
@@ -143,10 +145,12 @@ là ça va à la ligne.
 
 
 <details>
-  <summary>Envoyer les fichiers et lancer la mise à jour du site<summary>
+  <summary>Envoyer les fichiers<summary>
+
+Envoyer les fichiers et mettre à jour le site
 
 Sauvegardez votre fichier texte sous l'extension `.md`. C'est important, un fichier `.txt` ne marchera pas.
-   
+
 Connectez-vous au serveur avec Filezilla. Allez dans le dossier `calvinball-website` qui s'affiche. Vous devez alors envoyer vos fichiers comme ceci :
 
 - votre fichier audio doit aller dans le dossier `audio --> le nom-clé de votre podcast` et doit être en .MP3
@@ -154,4 +158,5 @@ Connectez-vous au serveur avec Filezilla. Allez dans le dossier `calvinball-webs
 - votre texte d'épisode doit aller dans le dossier `docs --> podcasts --> le nom-clé de votre podcast --> episodes`.
 
 Une fois que c'est fait, vous devez forcer la mise à jour du site et du flux RSS. Pour cela, il faut aller dans le dossier `generation_token` et créer un fichier qui s'appelle `token` (clic droit --> créer un nouveau fichier, puis rentrer dans la ligne de texte : `token`). Ce fichier indique au serveur qu'il doit se mettre à jour, et il sera supprimé dès que la mise à jour aura commencée. **Le serveur ne se met à jour que tous les quarts d'heure. Si vous avez créé le fichier "token" par exemple à 14h35, il commencera la mise à jour à 14h45. Désolé pour l'attente.**
+
 </details>
