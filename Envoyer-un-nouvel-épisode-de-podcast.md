@@ -1,6 +1,7 @@
 # Envoyer un épisode sur le serveur
 
-## Fichiers à préparer
+<details>
+  <summary>Fichiers à préparer</summary>
 
 Pour envoyer un nouvel épisode de podcast, il vous faudra préparer au moins 3 fichiers :
 
@@ -11,7 +12,10 @@ Pour envoyer un nouvel épisode de podcast, il vous faudra préparer au moins 3 
 
 Note à propos de l'image : vous pouvez uploader votre image en JPG, PNG, BMP, ce que vous voulez. **Si votre image n'est pas du JPG, le serveur la convertira automatiquement en JPG, et supprimera votre image d'origine.**
 
-## Texte pour créer la page web de l'épisode
+</details>
+
+<details>
+  <summary>Fichier texte pour créer l'épisode</summary>
 
 Copiez-collez ce texte dans un éditeur de texte ou dans un logiciel adapté au Markdown. 
 
@@ -52,13 +56,20 @@ is_explicit: false
 
 Pour info, c'est la ligne `<PodcastHeader/>` qui va générer automatiquement toute la tête de page avec votre titre, la date, le lecteur audio, etc. 
 
-## Mettre en forme la description
+</details>
+
+<details>
+  <summary>Mettre en forme la description</summary>
+
 
 Le serveur utilise un format de fichier texte appelé **Markdown**. C'est un fichier texte qui lui permet de créer la page web automatiquement.
 
 Voici tout ce que vous pouvez écrire dans votre description
 
 ```markdown
+Une barre horizontale 
+
+---------------------------
 
 ### Un gros titre
 
@@ -66,15 +77,22 @@ Voici tout ce que vous pouvez écrire dans votre description
 
 #### un titre encore plus petit
 
-- Faire une list
+- Faire une liste
 - avec des éléments
   + et des sous-listes
   + avec des sous-éléments
 
 Rajoutez un lien : [Le texte du lien](https://www.un-super-lien-sur-lequel-cliquer.com)
-Rajoutez une image qui vient d'un site extérieur : ![le texte qui s'affiche si l'image ne marche pas)[https://2img.net/h/www.parcsetjardins-rhonealpes.com/wp-content/uploads/2013/08/lArt-topiaire-%C3%A0-la-chinoise.png]
+
+Rajoutez une image qui vient d'un site extérieur : ![un texte qui s'affiche si l'image marche pas](https://thumbs.dreamstime.com/t/art-topiaire-de-renne-10497716.jpg)
+
 **Texte écrit en gras**
 *Texte écrit en italique*
+Pour aller à la ligne, il faut absolument laisser une ligne blanche
+entre les lignes
+sinon ça ne va pas à la ligne
+
+là ça va à la ligne.
 
 |  un   |  tableau   |  à quatre   | colonnes    |
 | --- | --- | --- | --- |
@@ -87,7 +105,9 @@ Rajoutez une image qui vient d'un site extérieur : ![le texte qui s'affiche si 
 
 Et le résultat que ça fait : 
 
+Une barre horizontale 
 
+---------------------------
 
 ### Un gros titre
 
@@ -95,15 +115,22 @@ Et le résultat que ça fait :
 
 #### un titre encore plus petit
 
-- Faire une list
+- Faire une liste
 - avec des éléments
   + et des sous-listes
   + avec des sous-éléments
 
 Rajoutez un lien : [Le texte du lien](https://www.un-super-lien-sur-lequel-cliquer.com)
+
 Rajoutez une image qui vient d'un site extérieur : ![un texte qui s'affiche si l'image marche pas](https://thumbs.dreamstime.com/t/art-topiaire-de-renne-10497716.jpg)
+
 **Texte écrit en gras**
 *Texte écrit en italique*
+Pour aller à la ligne, il faut absolument laisser une ligne blanche
+entre les lignes
+sinon ça ne va pas à la ligne
+
+là ça va à la ligne.
 
 |  un   |  tableau   |  à quatre   | colonnes    |
 | --- | --- | --- | --- |
@@ -111,3 +138,20 @@ Rajoutez une image qui vient d'un site extérieur : ![un texte qui s'affiche si 
 | A2    | B2    | C2, pif paf pouf |  D2   |
 | A3    | B3 bla bla bla | C3    |  D3   |
 | A4    | B4    | C4    |  D4   |
+
+</details>
+
+
+<details>
+  <summary>Envoyer les fichiers et lancer la mise à jour du site<summary>
+
+Sauvegardez votre fichier texte sous l'extension `.md`. C'est important, un fichier `.txt` ne marchera pas.
+   
+Connectez-vous au serveur avec Filezilla. Allez dans le dossier `calvinball-website` qui s'affiche. Vous devez alors envoyer vos fichiers comme ceci :
+
+- votre fichier audio doit aller dans le dossier `audio --> le nom-clé de votre podcast` et doit être en .MP3
+- votre image d'épisode doit aller dans le dossier `images --> full`. Si elle n'est pas en JPG, elle sera convertie automatiquement.
+- votre texte d'épisode doit aller dans le dossier `docs --> podcasts --> le nom-clé de votre podcast --> episodes`.
+
+Une fois que c'est fait, vous devez forcer la mise à jour du site et du flux RSS. Pour cela, il faut aller dans le dossier `generation_token` et créer un fichier qui s'appelle `token` (clic droit --> créer un nouveau fichier, puis rentrer dans la ligne de texte : `token`). Ce fichier indique au serveur qu'il doit se mettre à jour, et il sera supprimé dès que la mise à jour aura commencée. **Le serveur ne se met à jour que tous les quarts d'heure. Si vous avez créé le fichier "token" par exemple à 14h35, il commencera la mise à jour à 14h45. Désolé pour l'attente.**
+</details>
