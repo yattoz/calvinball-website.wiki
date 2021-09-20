@@ -1,0 +1,113 @@
+# Envoyer un épisode sur le serveur
+
+## Fichiers à préparer
+
+Pour envoyer un nouvel épisode de podcast, il vous faudra préparer au moins 3 fichiers :
+
+- votre épisode au format MP3
+- votre image d'épisode
+- un fichier texte qui contient les informations de votre épisode.
+- [optionnel] des images supplémentaires si vous voulez en rajouter dans la description de votre épisode.
+
+Note à propos de l'image : vous pouvez uploader votre image en JPG, PNG, BMP, ce que vous voulez. **Si votre image n'est pas du JPG, le serveur la convertira automatiquement en JPG, et supprimera votre image d'origine.**
+
+## Texte pour créer la page web de l'épisode
+
+Copiez-collez ce texte dans un éditeur de texte ou dans un logiciel adapté au Markdown. 
+
+
+J'attire votre attention sur plusieurs points importants :
+
+- `NOM_CLE_DU_PODCAST` pointe vers le dossier où vous mettez vos fichiers. Les seules valeurs acceptées sont : `calvinball, calweebball, capycast, ksdd, lappeldekathulu, lebestiairedesbesties, mjee, leretourdujeudi, lesfrancobelges, lesreglesdujeu, ludographie, recommande`
+- "AUTEUR_CLE_..." permet de créer des liens vers les pages des podcasteurs sur le site (onglet "Les gens"). Les seules valeurs acceptées sont : `ashki, bob, capycec, jok, juuniper, kalkulmatriciel, lucile, lyonsbanner, mathieuxgoux, pegase, sonneper, yattoz, zalifalcam`. Vous pouvez dupliquer la paire "name...key..." autant de fois que vous le voulez.
+- Ne changez que `NOM_DE_VOTRE_IMAGE`, et pas le `.jpg`. Rappel : **si votre image n'est pas uploadée en JPG, elle sera convertie en JPG par le serveur.**
+- Ecrivez la durée de votre podcast au format "heures:minutes:secondes" avec 2 caractères (par ex. "01:04:27" pour 1 heure, 4 minutes, 27 secondes)
+- Respectez le format de la date : `2021-09-13T16:53:06+00:00`. Il y a l'année, le mois, le jour, la lettre T, heures, minutes, secondes, le caractère +. L'heure n'est pas affichée sur le site, vous pouvez laisser T00:00:00+00:00, ça ne changera rien.
+- Vous pouvez changer `is_explicit: true` si vous voulez signaler que votre épisode est réservé à un public averti.
+
+```markdown
+---
+main_title: "Ecrivez le titre de votre épisode ici"
+image: "/images/NOM_CLE_DU_PODCAST/thumbnail/NOM_DE_VOTRE_IMAGE.jpg"
+episode_mp3: "/audio/NOM_DU_PODCAST/NOM_DE_VOTRE_EPISODE.mp3"
+duration: "HH:MM:SS"
+date: 2021-09-13T00:00:00+00:00
+
+author: "Ecrivez ici les auteurs du podcast (invisible sur le site, mais nécessaire pour les flux RSS)"
+
+people_link: 
+  - name: "Le nom du 1er auteur"
+    key: AUTEUR_CLE_1
+  - name: "Le nom du 2e auteur"
+    key: AUTEUR_CLE_2
+
+is_explicit: false
+---
+
+<PodcastHeader/>
+
+<!-- ECRIRE LA DESCRIPTION DE L'EPISODE SOUS CETTE LIGNE -->
+
+```
+
+Pour info, c'est la ligne `<PodcastHeader/>` qui va générer automatiquement toute la tête de page avec votre titre, la date, le lecteur audio, etc. 
+
+## Mettre en forme la description
+
+Le serveur utilise un format de fichier texte appelé **Markdown**. C'est un fichier texte qui lui permet de créer la page web automatiquement.
+
+Voici tout ce que vous pouvez écrire dans votre description
+
+```markdown
+
+### Un gros titre
+
+### un titre plus petit
+
+#### un titre encore plus petit
+
+- Faire une list
+- avec des éléments
+  + et des sous-listes
+  + avec des sous-éléments
+
+Rajoutez un lien : [Le texte du lien](https://www.un-super-lien-sur-lequel-cliquer.com)
+Rajoutez une image qui vient d'un site extérieur : ![le texte qui s'affiche si l'image ne marche pas)[https://2img.net/h/www.parcsetjardins-rhonealpes.com/wp-content/uploads/2013/08/lArt-topiaire-%C3%A0-la-chinoise.png]
+**Texte écrit en gras**
+*Texte écrit en italique*
+
+|  un   |  tableau   |  à quatre   | colonnes    |
+| --- | --- | --- | --- |
+| A1    | B1    | C1    |  D1   |
+| A2    | B2    | C2, pif paf pouf |  D2   |
+| A3    | B3 bla bla bla | C3    |  D3   |
+| A4    | B4    | C4    |  D4   |
+
+```
+
+Et le résultat que ça fait : 
+
+
+
+### Un gros titre
+
+### un titre plus petit
+
+#### un titre encore plus petit
+
+- Faire une list
+- avec des éléments
+  + et des sous-listes
+  + avec des sous-éléments
+
+Rajoutez un lien : [Le texte du lien](https://www.un-super-lien-sur-lequel-cliquer.com)
+Rajoutez une image qui vient d'un site extérieur : ![un texte qui s'affiche si l'image marche pas](https://thumbs.dreamstime.com/t/art-topiaire-de-renne-10497716.jpg)
+**Texte écrit en gras**
+*Texte écrit en italique*
+
+|  un   |  tableau   |  à quatre   | colonnes    |
+| --- | --- | --- | --- |
+| A1    | B1    | C1    |  D1   |
+| A2    | B2    | C2, pif paf pouf |  D2   |
+| A3    | B3 bla bla bla | C3    |  D3   |
+| A4    | B4    | C4    |  D4   |
