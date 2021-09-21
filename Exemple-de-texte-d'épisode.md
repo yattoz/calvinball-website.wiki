@@ -1,4 +1,4 @@
-Voici un exemple de page de podcast valide, pour référence. Vous pouvez également regarder les fichiers texte générés par le serveur quand il a récupéré vos anciens épisodes ! Ça peut vous aider aussi.
+Voici un exemple de page de podcast valide, pour référence. Vous pouvez également regarder les fichiers texte générés par le serveur quand il a récupéré vos anciens épisodes ! Ça peut vous aider aussi. **Cependant pensez à utiliser pour tout nouvel épisode uploadé un GUID bien unique, de préférence généré aléatoirement par un site comme [UUID Generator](https://www.uuidgenerator.net/).**
 
 ```markdown
 ---
