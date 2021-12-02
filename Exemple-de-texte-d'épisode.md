@@ -2,8 +2,7 @@ Voici un exemple de page de podcast valide, pour référence. Vous pouvez égale
 
 ```markdown
 ---
-# NE METTEZ PAS title: SVP. UTILISEZ main_title: MERCI.
-main_title: "Recommandé n°45 - Déso' pas déso'"
+title: "Recommandé n°45 - Déso' pas déso'"
 image: "/images/recommande/thumbnail/2021-09-19T00-00-00-02-00_Recommandn45Dsopasdso.jpg"
 date: 2021-09-19T00:00:00+02:00
 
