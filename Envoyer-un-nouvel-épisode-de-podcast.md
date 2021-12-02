@@ -22,7 +22,7 @@ Copiez-collez ce texte dans un éditeur de texte, puis lisez le paragraphe suiva
 
 ```markdown
 ---
-main_title: "Ecrivez le titre de votre épisode ici, entre guillemets"
+title: "Ecrivez le titre de votre épisode ici, entre guillemets"
 image: "/images/NOM_CLE_DU_PODCAST/thumbnail/NOM_DE_VOTRE_IMAGE.jpg"
 episode_mp3: "/audio/NOM_DU_PODCAST/NOM_DE_VOTRE_EPISODE.mp3"
 duration: "HH:MM:SS"
