@@ -63,82 +63,10 @@ Pour info, c'est la ligne `<PodcastHeader/>` qui va générer automatiquement to
 
 ## Mettre en forme la description
 
-Le serveur utilise un format de fichier texte appelé **Markdown**. C'est un fichier texte qui lui permet de créer la page web automatiquement.
+Le serveur utilise un format de fichier texte appelé **Markdown**. C'est un fichier texte qui lui permet de créer la page web automatiquement et l'élément dans le flux RSS aussi !
 
-Voici tout ce que vous pouvez écrire dans votre description
+Pour un petit guide du Markdown, [cliquez ici.](https://github.com/yattoz/calvinball-website/wiki/Guide-du-Markdown)
 
-```markdown
-Une barre horizontale 
-
----------------------------
-
-### Un gros titre
-
-### un titre plus petit
-
-#### un titre encore plus petit
-
-- Faire une liste
-- avec des éléments
-  + et des sous-listes
-  + avec des sous-éléments
-
-Rajoutez un lien : [Le texte du lien](https://www.un-super-lien-sur-lequel-cliquer.com)
-
-Rajoutez une image qui vient d'un site extérieur : ![un texte qui s'affiche si l'image marche pas](https://thumbs.dreamstime.com/t/art-topiaire-de-renne-10497716.jpg)
-
-**Texte écrit en gras**
-*Texte écrit en italique*
-Pour aller à la ligne, il faut absolument laisser une ligne blanche
-entre les lignes
-sinon ça ne va pas à la ligne
-
-là ça va à la ligne.
-
-|  un   |  tableau   |  à quatre   | colonnes    |
-| --- | --- | --- | --- |
-| A1    | B1    | C1    |  D1   |
-| A2    | B2    | C2, pif paf pouf |  D2   |
-| A3    | B3 bla bla bla | C3    |  D3   |
-| A4    | B4    | C4    |  D4   |
-
-```
-
-Et le résultat que ça fait : 
-
-Une barre horizontale 
-
----------------------------
-
-### Un gros titre
-
-#### un titre plus petit
-
-##### un titre encore plus petit
-
-- Faire une liste
-- avec des éléments
-  + et des sous-listes
-  + avec des sous-éléments
-
-Rajoutez un lien : [Le texte du lien](https://www.un-super-lien-sur-lequel-cliquer.com)
-
-Rajoutez une image qui vient d'un site extérieur : ![un texte qui s'affiche si l'image marche pas](https://thumbs.dreamstime.com/t/art-topiaire-de-renne-10497716.jpg)
-
-**Texte écrit en gras**
-*Texte écrit en italique*
-Pour aller à la ligne, il faut absolument laisser une ligne blanche
-entre les lignes
-sinon ça ne va pas à la ligne
-
-là ça va à la ligne.
-
-|  un   |  tableau   |  à quatre   | colonnes    |
-| --- | --- | --- | --- |
-| A1    | B1    | C1    |  D1   |
-| A2    | B2    | C2, pif paf pouf |  D2   |
-| A3    | B3 bla bla bla | C3    |  D3   |
-| A4    | B4    | C4    |  D4   |
 
 ## Envoyer les fichiers et mettre à jour le site
 
@@ -150,4 +78,22 @@ Connectez-vous au serveur avec FileZilla (voir page correpondante si vous ne sav
 - votre image d'épisode doit aller dans le dossier `images --> full`. Si elle n'est pas en JPG, elle sera convertie automatiquement.
 - votre texte d'épisode doit aller dans le dossier `docs --> podcasts --> le nom-clé de votre podcast --> episodes`.
 
-Une fois que c'est fait, vous devez forcer la mise à jour du site et du flux RSS. Pour cela, il faut aller dans le dossier `generation_token` et créer un fichier qui s'appelle `token` (dans FileZilla, clic droit --> créer un nouveau fichier, puis rentrer dans la ligne de texte : `token`). Ce fichier indique au serveur qu'il doit se mettre à jour, et il sera supprimé dès que la mise à jour aura commencée. **Le serveur ne se met à jour que tous les quarts d'heure. Si vous avez créé le fichier "token" par exemple à 14h35, il commencera la mise à jour à 14h45. Désolé pour l'attente.**
+### Tester le déploiement
+
+Vous pouvez tester le déploiement de votre épisode de podcast en déclenchant la mise à jour sur une copie du site qui est fait pour les tests. L'adresse de ce site de test est simplement : [https://dev.calvinballconsortium.fr](https://dev.calvinballconsortium.fr)
+
+Pour cela :
+- dans FileZilla, aller dans le dossier `generation_token` 
+- créer un fichier qui s'appelle `test` (dans FileZilla, clic droit --> créer un nouveau fichier, puis rentrer dans la ligne de texte : `test`).
+- attendez le prochain quart d'heure.
+- vous devriez voir votre épisode apparaitre correctement s'il n'y a pas de problème.
+
+### Déployer sur le vrai site
+
+Il suffit de créer un fichier avec le nom "token", et le reste est exactement pareil que pour le site de test.
+
+Pour cela :
+- dans FileZilla, aller dans le dossier `generation_token` 
+- créer un fichier qui s'appelle `token` (dans FileZilla, clic droit --> créer un nouveau fichier, puis rentrer dans la ligne de texte : `token`).
+- attendez le prochain quart d'heure.
+- vous devriez voir votre épisode apparaitre correctement s'il n'y a pas de problème.
