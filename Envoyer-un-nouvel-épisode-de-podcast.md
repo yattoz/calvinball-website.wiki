@@ -38,7 +38,14 @@ Pour un petit guide du Markdown, [cliquez ici.](https://github.com/yattoz/calvin
 
 ## Envoyer les fichiers et mettre à jour le site
 
-Connectez-vous au serveur avec FileZilla (voir page correpondante si vous ne savez pas faire). Allez dans le dossier `calvinball-website` qui s'affiche. Vous devez alors envoyer vos fichiers comme ceci :
+Connectez-vous au serveur avec FileZilla. Les informations à rentrer sont: 
+- Protocole : **STFP -- SSH File Protocol**
+- Hôte : **calvinballconsortium.fr**
+- Type d'authentification : **normale**
+- Identifiant : votre nom d'utilisateur
+- Mot de passe : votre mot de passe
+
+Allez dans le dossier `calvinball-website` qui s'affiche. Vous devez alors envoyer vos fichiers comme ceci :
 
 - votre fichier audio doit aller dans le dossier `audio --> le nom-clé de votre podcast` et doit être en .MP3
 - votre image d'épisode doit aller dans le dossier `images --> full`. Si elle n'est pas en JPG, elle sera convertie automatiquement.
