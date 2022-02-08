@@ -48,22 +48,15 @@ Connectez-vous au serveur avec FileZilla (voir page correpondante si vous ne sav
 
 Vous pouvez tester le déploiement de votre épisode de podcast en déclenchant la mise à jour sur une copie du site qui est fait pour les tests. L'adresse de ce site de test est simplement : [https://dev.calvinballconsortium.fr](https://dev.calvinballconsortium.fr)
 
-Pour cela :
-- dans FileZilla, aller dans le dossier `generation_token` 
-- créer un fichier qui s'appelle `test` (dans FileZilla, clic droit --> créer un nouveau fichier, puis rentrer dans la ligne de texte : `test`).
-- attendez le prochain quart d'heure.
-- vous devriez voir votre épisode apparaitre correctement s'il n'y a pas de problème.
+Pour cela:
 
-**Si l'épisode est à paraitre dans le futur, il n'apparaitra pas dans la liste des épisodes ni dans le flux RSS avant sa date de parution. Sa page web sera tout de même générée, et en connaissant son URL vous pouvez y accéder.**
+- Connectez vous avec vos identifiants sur le site [https://cockpit.calvinballconsortium.fr/](https://cockpit.calvinballconsortium.fr/)
+- Dans la colonne de gauche, cliquez sur "Mise à jour du site"
+- cliquez sur le bouton "Mettre à jour le site de test".
+
 
 ### Déployer sur le vrai site
 
-Il suffit de créer un fichier avec le nom "token", et le reste est exactement pareil que pour le site de test.
+Faire la mise à jour du vrai site va non seulement créer les pages web pour le site, mais aussi mettre à jour les flux RSS pour vos abonnés.
 
-Pour cela :
-- dans FileZilla, aller dans le dossier `generation_token` 
-- créer un fichier qui s'appelle `token` (dans FileZilla, clic droit --> créer un nouveau fichier, puis rentrer dans la ligne de texte : `token`).
-- attendez le prochain quart d'heure.
-- vous devriez voir votre épisode apparaitre correctement s'il n'y a pas de problème.
-
-**Si l'épisode est à paraitre dans le futur, il n'apparaitra pas dans la liste des épisodes ni dans le flux RSS avant sa date de parution. Sa page web sera tout de même générée, et en connaissant son URL vous pouvez y accéder.**
+Pour cela, faites pareil que pour le site de dev, mais à la fin cliquez sur le bouton "Mettre à jour le site".
