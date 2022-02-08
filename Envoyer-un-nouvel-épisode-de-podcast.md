@@ -39,7 +39,7 @@ Pour un petit guide du Markdown, [cliquez ici.](https://github.com/yattoz/calvin
 ## Envoyer les fichiers et mettre à jour le site
 
 Connectez-vous au serveur avec FileZilla. Les informations à rentrer sont: 
-- Protocole : **STFP -- SSH File Protocol**
+- Protocole : **STFP - SSH File Protocol**
 - Hôte : **calvinballconsortium.fr**
 - Type d'authentification : **normale**
 - Identifiant : votre nom d'utilisateur
