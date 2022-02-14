@@ -18,6 +18,7 @@ Pour une nouvelle émission, il faut préparer :
   + "Un peu n'importe quand"
   + "Quand un épisode est prêt"
 etc. mais quelque chose qu'on puisse afficher.
+- **Un premier épisode prêt.** Un flux RSS n'est valide chez Apple/Spotify que s'il y a déjà au moins un épisode. [Voir "Envoyer un nouvel épisode de podcast](https://github.com/yattoz/calvinball-website/wiki/Envoyer-un-nouvel-%C3%A9pisode-de-podcast) pour savoir ce qu'il faut préparer à ce sujet.
 
 Optionnel:
 
