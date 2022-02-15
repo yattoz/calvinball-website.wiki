@@ -1,6 +1,6 @@
 ## Aide-mémoire pour l'ajout d'une nouvelle émission
 
-1. Remplir [le formulaire de nouvelle émission](./assets/formulaire_nouvelle_emission.doc)
+1. Remplir [le formulaire de nouvelle émission](./assets/formulaire_nouvelle_emission.doc). Les modalités de retour sont indiquées en tête du document.
 
 2. Suivre la même procédure que dans MIGRATION pour préparer tous les fichiers sur le serveur (c'est à l'admin de le faire)
 
