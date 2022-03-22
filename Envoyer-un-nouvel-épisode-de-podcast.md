@@ -10,6 +10,12 @@ Pour envoyer un nouvel épisode de podcast, il vous faudra préparer au moins 3 
 
 Note à propos de l'image : vous pouvez uploader votre image en JPG, PNG, BMP, ce que vous voulez. **Si votre image n'est pas du JPG, le serveur la convertira automatiquement en JPG, et supprimera votre image d'origine.**
 
+Attention : Apple Podcast a des règles un peu strictes. Ils demandent que les images soient:
+- **au format carré**
+- **d'au moins 1000 x 1000 pixels.**
+
+La plupart des gens uploadent une image de 1000 x 1000 pixels, parfois 1400 x 1400 pixels. 
+
 ## Ecrire la fiche d'épisode
 
 Un formulaire pour générer une fiche d'épisode valide est disponible ici :
