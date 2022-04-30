@@ -35,6 +35,10 @@ Parmi les choses que vous pourriez vouloir changer:
 
 Si vous voulez écrire vous-même votre fichier Markdown avec l'en-tête, vous pouvez [suivre la documentation "Ecrire manuellement une fiche d'épisode"](https://github.com/yattoz/calvinball-website/wiki/Ecrire-manuellement-une-fiche-d'%C3%A9pisode
 
+Lorsque toutes les infos sont valides, vous pourrez télécharger une fichier Markdown (c'est un fichier texte), dont le contenu peut être prévisualisé en bas de la fenêtre de votre navigateur.
+
+Note : le nom de ce fichier donnera l'URL de votre podcast sur le site web. Si vous avez déjà publié votre épisode, mis des liens sur Twitter et envoyé des liens à vos contacts, alors ne changez pas le nom de ce fichier ! Si vous le faites, les liens que vous avez envoyés pointeront toujours vers l'ancienne page, et vous ne voulez pas avoir deux pages différentes qui se baladent dans la nature.
+
 ## Mettre en forme la description
 
 Le serveur utilise un format de fichier texte appelé **Markdown**. C'est un fichier texte qui lui permet de créer la page web automatiquement et l'élément dans le flux RSS aussi !
