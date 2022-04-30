@@ -37,7 +37,7 @@ Si vous voulez écrire vous-même votre fichier Markdown avec l'en-tête, vous p
 
 Lorsque toutes les infos sont valides, vous pourrez télécharger une fichier Markdown (c'est un fichier texte), dont le contenu peut être prévisualisé en bas de la fenêtre de votre navigateur.
 
-Note : le nom de ce fichier donnera l'URL de votre podcast sur le site web. Si vous avez déjà publié votre épisode, mis des liens sur Twitter et envoyé des liens à vos contacts, alors ne changez pas le nom de ce fichier ! Si vous le faites, les liens que vous avez envoyés pointeront toujours vers l'ancienne page, et vous ne voulez pas avoir deux pages différentes qui se baladent dans la nature.
+Note : le nom de ce fichier donnera l'URL de votre podcast sur le site web. **Si vous avez déjà publié votre épisode, mis des liens sur Twitter et envoyé des liens à vos contacts, alors ne changez pas le nom de ce fichier Markdown !** Si vous le faites, les liens que vous avez envoyés pointeront toujours vers l'ancienne page.
 
 ## Mettre en forme la description
 
