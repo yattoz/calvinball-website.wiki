@@ -25,9 +25,11 @@ Rajoutez une image qui vient d'un site extérieur : ![un texte qui s'affiche si 
 
 **Texte écrit en gras**
 *Texte écrit en italique*
-Pour aller à la ligne, il faut absolument laisser une ligne blanche
-entre les lignes
-sinon ça ne va pas à la ligne
+Le texte ira automatiquement à la ligne
+Avec le format markdown employé sur le site.
+dans la preview de cette documentation, la mise à la ligne se fait en laissant une ligne blanche.
+
+Laisser une ligne blanche marque le début d'un nouveau paragraphe.
 
 là ça va à la ligne.
 
