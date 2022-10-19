@@ -87,6 +87,17 @@ then you can just run this as root (using su)
 /usr/sbin/adduser $PODCASTKEY
 ```
 
+Create dirs and feed if they don't exist
+```bash
+mkdir -p /home/yattoz/calvinball-website/audio/$PODCASTKEY
+mkdir -p /home/yattoz/calvinball-website/images/$PODCASTKEY/full
+mkdir -p /home/yattoz/calvinball-website/images/$PODCASTKEY/thumbnail
+mkdir -p /home/yattoz/calvinball-website/resources/$PODCASTKEY
+mkdir -p /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
+touch /home/yattoz/calvinball-website/docs/.vuepress/public/podcasts/$PODCASTKEY/feed.xml
+```
+
+
 ```bash
 chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/audio/$PODCASTKEY
 chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/images/$PODCASTKEY
