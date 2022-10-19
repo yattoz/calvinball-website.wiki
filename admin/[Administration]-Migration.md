@@ -97,6 +97,7 @@ mkdir -p /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
 touch /home/yattoz/calvinball-website/docs/.vuepress/public/podcasts/$PODCASTKEY/feed.xml
 ```
 
+Then chmod/chown the folders so that the user can use them.
 
 ```bash
 chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/audio/$PODCASTKEY
