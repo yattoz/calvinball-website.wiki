@@ -82,12 +82,7 @@ so in bash:
 export PODCASTKEY=the_podcast_key
 ```
 
-then you can just run this as root (using su)
-```bash
-/usr/sbin/adduser $PODCASTKEY
-```
-
-Create dirs and feed if they don't exist
+Create dirs and feed if they don't exist, as user yattoz (for feed.xml to be owned by user yattoz)
 ```bash
 mkdir -p /home/yattoz/calvinball-website/audio/$PODCASTKEY
 mkdir -p /home/yattoz/calvinball-website/images/$PODCASTKEY/full
@@ -96,6 +91,13 @@ mkdir -p /home/yattoz/calvinball-website/resources/$PODCASTKEY
 mkdir -p /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
 touch /home/yattoz/calvinball-website/docs/.vuepress/public/podcasts/$PODCASTKEY/feed.xml
 ```
+
+
+Switch to root then you can just run this (using su)
+```bash
+/usr/sbin/adduser $PODCASTKEY
+```
+
 
 Then chmod/chown the folders so that the user can use them.
 
