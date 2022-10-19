@@ -89,6 +89,7 @@ mkdir -p /home/yattoz/calvinball-website/images/$PODCASTKEY/full
 mkdir -p /home/yattoz/calvinball-website/images/$PODCASTKEY/thumbnail
 mkdir -p /home/yattoz/calvinball-website/resources/$PODCASTKEY
 mkdir -p /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
+mkdir -p /home/yattoz/calvinball-website/docs/.vuepress/public/podcasts/$PODCASTKEY/
 touch /home/yattoz/calvinball-website/docs/.vuepress/public/podcasts/$PODCASTKEY/feed.xml
 ```
 
