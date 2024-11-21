@@ -44,27 +44,27 @@ You should be good to go now for the server.
 # as user $PODCASTKEY
 export PODCASTKEY=$USER
 
-cp -a /home/yattoz/calvinball-website/audio/$PODCASTKEY $HOME/"$PODCASTKEY"_audio
-cp -a /home/yattoz/calvinball-website/images/$PODCASTKEY/full $HOME/"$PODCASTKEY"_images
-cp -a /home/yattoz/calvinball-website/resources/$PODCASTKEY $HOME/"$PODCASTKEY"_resources
-cp -a /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY/episodes $HOME/"$PODCASTKEY"_episodes
+cp -a /calvinballconsortium/audio/$PODCASTKEY $HOME/"$PODCASTKEY"_audio
+cp -a /calvinballconsortium/images/$PODCASTKEY/full $HOME/"$PODCASTKEY"_images
+cp -a /calvinballconsortium/resources/$PODCASTKEY $HOME/"$PODCASTKEY"_resources
+cp -a /calvinballconsortium/docs/podcasts/$PODCASTKEY/episodes $HOME/"$PODCASTKEY"_episodes
 
 mkdir $HOME/generation_token
 ```
 
 ```bash
 # as user yattoz for user $PODCASTKEY
-rm -rf /home/yattoz/calvinball-website/audio/$PODCASTKEY
-ln -s /home/$PODCASTKEY/"$PODCASTKEY"_audio /home/yattoz/calvinball-website/audio/$PODCASTKEY
+rm -rf /calvinballconsortium/audio/$PODCASTKEY
+ln -s /home/$PODCASTKEY/"$PODCASTKEY"_audio /calvinballconsortium/audio/$PODCASTKEY
 
-rm -rf /home/yattoz/calvinball-website/images/$PODCASTKEY/full
-ln -s /home/$PODCASTKEY/"$PODCASTKEY"_images /home/yattoz/calvinball-website/images/$PODCASTKEY/full
+rm -rf /calvinballconsortium/images/$PODCASTKEY/full
+ln -s /home/$PODCASTKEY/"$PODCASTKEY"_images /calvinballconsortium/images/$PODCASTKEY/full
 
-rm -rf /home/yattoz/calvinball-website/resources/$PODCASTKEY
-ln -s /home/$PODCASTKEY/"$PODCASTKEY"_resources /home/yattoz/calvinball-website/resources/$PODCASTKEY
+rm -rf /calvinballconsortium/resources/$PODCASTKEY
+ln -s /home/$PODCASTKEY/"$PODCASTKEY"_resources /calvinballconsortium/resources/$PODCASTKEY
 
-rm -rf /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY/episodes
-ln -s /home/$PODCASTKEY/"$PODCASTKEY"_episodes /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY/episodes
+rm -rf /calvinballconsortium/docs/podcasts/$PODCASTKEY/episodes
+ln -s /home/$PODCASTKEY/"$PODCASTKEY"_episodes /calvinballconsortium/docs/podcasts/$PODCASTKEY/episodes
 
 ```
 
@@ -84,17 +84,18 @@ export PODCASTKEY=the_podcast_key
 
 Create dirs and feed if they don't exist, as user yattoz (for feed.xml to be owned by user yattoz)
 ```bash
-mkdir -p /home/yattoz/calvinball-website/audio/$PODCASTKEY
-mkdir -p /home/yattoz/calvinball-website/images/$PODCASTKEY/full
-mkdir -p /home/yattoz/calvinball-website/images/$PODCASTKEY/thumbnail
-mkdir -p /home/yattoz/calvinball-website/resources/$PODCASTKEY
-mkdir -p /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
-mkdir -p /home/yattoz/calvinball-website/docs/.vuepress/public/podcasts/$PODCASTKEY/
-touch /home/yattoz/calvinball-website/docs/.vuepress/public/podcasts/$PODCASTKEY/feed.xml
+mkdir -p /calvinballconsortium/audio/$PODCASTKEY
+mkdir -p /calvinballconsortium/images/$PODCASTKEY/full
+mkdir -p /calvinballconsortium/images/$PODCASTKEY/thumbnail
+mkdir -p /calvinballconsortium/resources/$PODCASTKEY
+mkdir -p /calvinballconsortium/docs/podcasts/$PODCASTKEY
+mkdir -p /calvinballconsortium/docs/.vuepress/public/podcasts/$PODCASTKEY/
+touch /calvinballconsortium/docs/.vuepress/public/podcasts/$PODCASTKEY/feed.xml
 ```
 
 
 Switch to root then you can just run this (using su)
+
 ```bash
 /usr/sbin/adduser $PODCASTKEY
 ```
@@ -103,16 +104,16 @@ Switch to root then you can just run this (using su)
 Then chmod/chown the folders so that the user can use them.
 
 ```bash
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/audio/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/images/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/resources/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
-chmod 775 -R /home/yattoz/calvinball-website/audio/$PODCASTKEY
-chmod 775 -R /home/yattoz/calvinball-website/images/$PODCASTKEY
-chmod 775 -R /home/yattoz/calvinball-website/resources/$PODCASTKEY
-chmod 775 -R /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/audio/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/images/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/resources/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/docs/podcasts/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/audio/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/images/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/resources/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/docs/podcasts/$PODCASTKEY
 /usr/sbin/usermod -G podcasters $PODCASTKEY
-ln -s /home/yattoz/calvinball-website /home/$PODCASTKEY/calvinball-website
+ln -s /calvinballconsortium /home/$PODCASTKEY/calvinball-website
 ```
 
 
@@ -128,10 +129,10 @@ su
 
 ```bash
 # as root
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/audio/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/images/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/resources/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/audio/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/images/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/resources/$PODCASTKEY
+chown -R $PODCASTKEY:yattoz /calvinballconsortium/docs/podcasts/$PODCASTKEY
 ```
 
 This should allow user $PODCASTKEY to write on the directories they have access as a group.
@@ -139,10 +140,10 @@ This should allow user $PODCASTKEY to write on the directories they have access 
 Remember to chmod 775 these folders too (give RWX access to group!)
 
 ```bash
-chmod 775 -R /home/yattoz/calvinball-website/audio/$PODCASTKEY
-chmod 775 -R /home/yattoz/calvinball-website/images/$PODCASTKEY
-chmod 775 -R /home/yattoz/calvinball-website/resources/$PODCASTKEY
-chmod 775 -R /home/yattoz/calvinball-website/docs/podcasts/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/audio/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/images/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/resources/$PODCASTKEY
+chmod 775 -R /calvinballconsortium/docs/podcasts/$PODCASTKEY
 ```
 
 - from root account, add user to `podcasters` group to have access to `generation_token`:
@@ -157,5 +158,5 @@ People with the account should now drop their files in the correct folders.
 For ease of manipulation create a symlink to the calvinball-website folder in their home:
 
 ```bash
-ln -s /home/yattoz/calvinball-website /home/$PODCASTKEY/calvinball-website
+ln -s /calvinballconsortium /home/$PODCASTKEY/calvinball-website
 ```
