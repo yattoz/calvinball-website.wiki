@@ -1,13 +1,26 @@
 Bienvenue sur le Wiki du Calvinball Consortium.
 
-Sur ce wiki je vais mettre: 
 
-- la documentation pour migrer un podcast (en anglais)
-- la documentation pour créer un nouvel épisode de podcast (en français)
+Voici la documentation pour la création de votre podcast avec le Calvinball Consortium.
 
-Voir la liste des pages ci-contre pour trouver la documentation qu'il vous faut. Vous y trouverez :
+Il contient des guides techniques et de la documentation pour utiliser les services de notre serveur.
 
-- le formulaire de nouvelle émission, à remplir et renvoyer pour 
-- des fiches techniques sur comment uploader votre épisode
-- un guide du Markdown pour mettre du style dans vos descriptions
-- une explication de comment stocker des fichiers tiers relatifs à votre podcast, dits "ressources" (PDF, images supplémentaires dans la description, ePUB accompagnant vos épisodes...)
+## Créer un épisode audio de podcast
+
+- [Utiliser Mumble, le serveur audio pour enregistrer à plusieurs](./Utiliser-Mumble)
+<!-- - Du montage audio avancé avec Reaper -->
+
+## Création d'une nouvelle émission
+
+Note : il est fortement conseillé de faire ces étapes **dans l'ordre**.
+
+- Préparer toutes les informations: [Formulaire de nouvelle émission](./Formulaire-de-nouvelle-émission)
+- Contacter l'administration pour faire la création de l'émission
+- [Créer ses comptes en ligne pour son podcast](./Créer-ses-comptes-en-ligne-pour-son-podcast-(Apple,-Spotify))
+- Re-contacter l'administration pour mettre à jour la page de l'émission
+
+## Publier un épisode de podcast
+
+
+- [Envoyer un nouvel épisode de podcast sur le serveur](./Envoyer-un-nouvel-épisode-de-podcast)
+ 
