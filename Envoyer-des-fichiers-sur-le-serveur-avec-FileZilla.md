@@ -10,6 +10,19 @@ Choisissez **FileZilla Client** et ouvrez-le.
 
 ## Enregistrer le serveur
 
+> [!TIP]
+> Si vous utilisez votre mot de passe pour vous connectez, la procédure change !
+> A présent, vous allez devoir utiliser un fichier qui va servir de mot de passe, à la place de votre mot de passe habituel. Pour récupérer ce fichier, c'est très simple :
+>
+> - Connectez-vous au serveur comme d'habitude.
+> - Allez dans le dossier `.ssh` (1)
+> - Téléchargez le fichier `id_rsa_lenomdevotrepodcast.ppk`.
+>
+> Ce fichier en .ppk s'appelle un **fichier de clé**. Il y a sur votre compte une "serrure" qui est installée et qui correspond exactement à cette "clé". Continuez la lecture pour changer votre mode de connexion et utiliser ce fichier de clé à la place de votre mot de passe.
+> ![](./img/filezilla/get-ppk.png)
+
+Avant toute chose, assurez-vous d'avoir le **fichier de clé** pour vous connecter au serveur.
+
 Cliquez sur le bouton "Serveurs" en haut à gauche pour ouvrir la fenêtre de connexion.
 
 ![](./img/filezilla/connect-button.png)
@@ -20,12 +33,12 @@ Une nouvelle fenêtre s'ouvre.
 2. Remplissez le nom que vous souhaitez pour le nouveau site.
 
 Remplissez comme l'image les champs a, b, c, d, e, f.
-- Protocole : **SFTP SSH File Transfer Protocol**
-- Hôte : **calvinballconsortium.fr** (pas de https, pas de www)
-- Port : le port indiqué sur la capture d'écran.
-- Type d'authentification : **Fichier de clef**
-- Utilisateur : *le nom de votre compte / podcast*
-- Fichier de clef : cliquez sur "Parcourir" et sélectionnez le fichier de clef que vous avez reçu.
+- a. Protocole : **SFTP SSH File Transfer Protocol**
+- b. Hôte : **calvinballconsortium.fr** (pas de https, pas de www)
+- c. Port : le port indiqué sur la capture d'écran.
+- d. Type d'authentification : **Fichier de clef**
+- e. Utilisateur : *le nom de votre compte / podcast*
+- f. Fichier de clef : cliquez sur "Parcourir" et sélectionnez le **fichier de clef** en .ppk que vous avez reçu.
 
 3. Cliquez sur OK pour valider et fermer cette fenêtre.
 
