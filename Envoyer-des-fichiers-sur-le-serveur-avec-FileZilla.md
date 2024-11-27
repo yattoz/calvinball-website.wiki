@@ -35,9 +35,9 @@ Une nouvelle fenêtre s'ouvre.
 Remplissez comme l'image les champs a, b, c, d, e, f.
 - a. Protocole : **SFTP SSH File Transfer Protocol**
 - b. Hôte : **calvinballconsortium.fr** (pas de https, pas de www)
-- c. Port : le port indiqué sur la capture d'écran.
+- c. Port : Rentrez bien **le numéro de port indiqué sur la capture d'écran**.
 - d. Type d'authentification : **Fichier de clef**
-- e. Utilisateur : *le nom de votre compte / podcast*
+- e. Utilisateur : **le nom de votre compte / podcast**
 - f. Fichier de clef : cliquez sur "Parcourir" et sélectionnez le **fichier de clef** en .ppk que vous avez reçu.
 
 3. Cliquez sur OK pour valider et fermer cette fenêtre.
