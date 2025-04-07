@@ -90,7 +90,7 @@ mkdir -p /calvinballconsortium/images/$PODCASTKEY/thumbnail
 mkdir -p /calvinballconsortium/resources/$PODCASTKEY
 mkdir -p /calvinballconsortium/docs/podcasts/$PODCASTKEY
 mkdir -p /calvinballconsortium/docs/.vuepress/public/podcasts/$PODCASTKEY/
-touch /calvinballconsortium/docs/.vuepress/public/podcasts/$PODCASTKEY/feed.xml
+touch /opt/calvinball-website/public/podcasts/$PODCASTKEY/feed.xml
 ```
 
 
