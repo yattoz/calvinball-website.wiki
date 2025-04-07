@@ -53,7 +53,7 @@ mkdir $HOME/generation_token
 ```
 
 ```bash
-# as user yattoz for user $PODCASTKEY
+# as user developer for user $PODCASTKEY
 rm -rf /calvinballconsortium/audio/$PODCASTKEY
 ln -s /home/$PODCASTKEY/"$PODCASTKEY"_audio /calvinballconsortium/audio/$PODCASTKEY
 
@@ -104,10 +104,10 @@ Switch to root then you can just run this (using su)
 Then chmod/chown the folders so that the user can use them.
 
 ```bash
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/audio/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/images/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/resources/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/docs/podcasts/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/audio/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/images/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/resources/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/docs/podcasts/$PODCASTKEY
 chmod 775 -R /calvinballconsortium/audio/$PODCASTKEY
 chmod 775 -R /calvinballconsortium/images/$PODCASTKEY
 chmod 775 -R /calvinballconsortium/resources/$PODCASTKEY
@@ -129,10 +129,10 @@ su
 
 ```bash
 # as root
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/audio/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/images/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/resources/$PODCASTKEY
-chown -R $PODCASTKEY:yattoz /calvinballconsortium/docs/podcasts/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/audio/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/images/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/resources/$PODCASTKEY
+chown -R $PODCASTKEY:developer /calvinballconsortium/docs/podcasts/$PODCASTKEY
 ```
 
 This should allow user $PODCASTKEY to write on the directories they have access as a group.
